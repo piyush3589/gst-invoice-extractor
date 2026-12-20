@@ -1,0 +1,6 @@
+google-genai
+streamlit
+pandas
+pypdf
+reportlab
+pytest
